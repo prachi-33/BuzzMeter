@@ -1,0 +1,36 @@
+# Web framework
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Data & ML core
+pandas
+numpy<2.0.0
+scikit-learn
+xgboost
+imbalanced-learn
+joblib
+
+# NLP
+textblob
+vaderSentiment
+
+# Explainability
+shap
+
+# Hyperparameter tuning
+optuna
+
+# Validation
+pydantic
+
+# Utilities
+python-dotenv
+scipy
+matplotlib
+# Image Analysis
+opencv-python
+Pillow
+
+# Groq AI (Vision + LLaMA)
+groq
